@@ -1,5 +1,7 @@
 # Complete Resolution of Both Open Problems on Integral Inequalities (`FORM-20742`)
 
+[![unsolved-science PR #4900](https://img.shields.io/badge/unsolved--science-PR%20%234900-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4900)
+
 This repository contains a complete, machine-verified resolution of **both Open Problem 1 and Open Problem 2** (plus an exact rational refutation of Theorem 2.1 Case 1) from:
 
 > Artion Kashuri and Rozana Liko, *"Some new results of two open problems related to integral inequalities"*, *Journal of Mathematical Inequalities* **10**(3) (2016), 877–883. DOI: `10.7153/jmi-10-70` (Diamond Open Access).
