@@ -1,6 +1,7 @@
 # Complete Resolution of Both Open Problems on Integral Inequalities (`FORM-20742`)
 
 [![unsolved-science PR #4900](https://img.shields.io/badge/unsolved--science-PR%20%234900-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4900)
+[![Verify Lean 4](https://github.com/sntntHb/integral-inequalities-open-problems-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/integral-inequalities-open-problems-lean4/actions/workflows/verify.yml)
 
 This repository contains a complete, machine-verified resolution of **both Open Problem 1 and Open Problem 2** (plus an exact rational refutation of Theorem 2.1 Case 1) from:
 

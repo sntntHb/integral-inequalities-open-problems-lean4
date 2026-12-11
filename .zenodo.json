@@ -1,0 +1,16 @@
+{
+  "title": "Complete Resolution of Both Open Problems on Integral Inequalities (FORM-20742)",
+  "description": "Pure Lean 4 (Init-only) complete necessary-and-sufficient characterization of Open Problems 1 & 2 of Kashuri & Liko (JMI 2016, FORM-20742), plus exact rational refutation of Theorem 2.1 Case 1",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ]
+}
